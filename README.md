@@ -62,6 +62,14 @@ innbook-api-examples/
 - [Technical Documentation](https://wiki.inn-book.com)
 - [Platform Modules](https://inn-book.com/details/module)
 - [Inn-Book GitHub Organization](https://github.com/innbook-platform)
+- 
+## Developer Resources
+
+- [Installation & Distribution](https://github.com/innbook-platform/innbook-distribution)
+- [GitHub Discussions](https://github.com/orgs/innbook-platform/discussions)
+- [Report an Issue](https://github.com/innbook-platform/innbook/issues)
+
+Examples are added and verified progressively. Check the repository for available implementations.
 
 ## Contributing
 
